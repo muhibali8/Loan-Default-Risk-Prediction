@@ -1,0 +1,8 @@
+Pandas
+Numpy
+Seaborn
+Matplotlib
+Scikit-learn
+Logistic Regression
+XGBoost Classifier
+Jupyter
